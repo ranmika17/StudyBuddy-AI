@@ -56,7 +56,7 @@ export function FooterSection() {
               <div className="w-12 h-12 bg-gradient-primary rounded-xl flex items-center justify-center shadow-primary">
                 <Brain className="h-7 w-7 text-white" />
               </div>
-              <span className="font-bold text-2xl bg-gradient-primary bg-clip-text text-transparent">
+              <span className="font-bold text-2xl bg-clip-text text-transparent bg-gradient-to-r from-primary to-secondary leading-tight bg-clip-text text-transparent">
                 StudyMate AI
               </span>
             </div>

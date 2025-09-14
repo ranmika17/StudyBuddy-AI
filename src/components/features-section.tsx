@@ -82,7 +82,7 @@ export function FeaturesSection() {
           
           <h2 className="text-5xl md:text-6xl font-bold mb-6 animate-fade-in">
             Next-Generation
-            <span className="bg-gradient-primary bg-clip-text text-transparent"> Learning Platform</span>
+            <span className="bg-clip-text text-transparent bg-gradient-to-r from-primary to-secondary leading-tightbg-gradient-primary bg-clip-text text-transparent"> Learning Platform</span>
           </h2>
           <p className="text-xl text-muted-foreground max-w-4xl mx-auto animate-slide-up leading-relaxed">
             Experience the future of education with our comprehensive suite of AI-powered tools 

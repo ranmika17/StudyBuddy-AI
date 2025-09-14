@@ -146,21 +146,13 @@
 
 @layer utilities {
   /* AI Gradient Utilities */
-.bg-gradient-primary {
+   .bg-gradient-primary {
   background: var(--gradient-primary);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-  background-clip: text;
-  color: transparent;
-}
+  }
 
-.bg-gradient-secondary {
+  .bg-gradient-secondary {
   background: var(--gradient-secondary);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-  background-clip: text;
-  color: transparent;
-}
+  }
 
   
   .bg-gradient-secondary {

@@ -16,7 +16,7 @@ const Index = () => {
           <div className="container mx-auto px-4 text-center">
             <div className="max-w-4xl mx-auto">
               <h2 className="text-4xl md:text-5xl font-bold mb-6 animate-fade-in">
-                About <span className="bg-gradient-primary bg-clip-text text-transparent">StudyMate AI</span>
+                About <span className="bg-clip-text text-transparent bg-gradient-to-r from-primary to-secondary leading-tight">StudyMate AI</span>
               </h2>
               <p className="text-xl text-muted-foreground leading-relaxed animate-slide-up">
                 StudyMate AI represents the future of personalized education, combining advanced artificial intelligence 

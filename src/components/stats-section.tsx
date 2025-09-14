@@ -7,6 +7,7 @@ interface StatItem {
   suffix: string
   label: string
   color: string
+   
 }
 
 const stats: StatItem[] = [
@@ -83,9 +84,9 @@ function AnimatedCounter({ value, suffix, duration = 2000 }: { value: number; su
     animationFrame = requestAnimationFrame(animate)
     return () => cancelAnimationFrame(animationFrame)
   }, [isVisible, value, duration])
-
+  
   return (
-    <div ref={ref} className="text-4xl md:text-5xl font-bold bg-gradient-primary bg-clip-text text-transparent">
+    <div ref={ref} className="text-4xl md:text-5xl font-bold bg-clip-text text-transparent bg-gradient-to-r from-primary to-secondary leading-tigh">
       {count.toLocaleString()}{suffix}
     </div>
   )
@@ -93,7 +94,7 @@ function AnimatedCounter({ value, suffix, duration = 2000 }: { value: number; su
 
 export function StatsSection() {
   return (
-    <section id="stats" className="py-20 bg-gradient-card relative overflow-hidden">
+    <section id="stats" className="py-20 bg-gradient-card relative overflow-hidden ">
       {/* Background Pattern */}
       <div className="absolute inset-0 opacity-5">
         <div className="absolute inset-0" style={{
@@ -106,7 +107,7 @@ export function StatsSection() {
         <div className="text-center mb-16">
           <h2 className="text-4xl md:text-5xl font-bold mb-4 animate-fade-in">
             Trusted by Students
-            <span className="bg-gradient-primary bg-clip-text text-transparent"> Worldwide</span>
+            <span className="bg-clip-text text-transparent bg-gradient-to-r from-primary to-secondary font-extrabold leading-tight "> Worldwide</span>
           </h2>
           <p className="text-xl text-muted-foreground max-w-2xl mx-auto animate-slide-up">
             Join thousands of students who have transformed their learning experience with StudyMate AI
